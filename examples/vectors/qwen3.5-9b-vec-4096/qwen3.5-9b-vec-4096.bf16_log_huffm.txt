@@ -1,0 +1,669 @@
+
+Local block keys list ( 13 keys )
+
+SEQ #000   L=2  R=3 T=[m]      04 04                                 CNT=   29  | STAT | 
+SEQ #001   L=2  R=3 T=[*]      04 03                                 CNT=   23  | STAT | 
+SEQ #002   L=2  R=2 T=[*]      02 03                                 CNT=   18  | STAT | 
+SEQ #003   L=2  R=3 T=[*]      05 03                                 CNT=   18  | STAT | 
+SEQ #004   L=1  R=2 T=[s]      02                                    CNT=   59  | STAT | 
+SEQ #005   L=1  R=3 T=[s]      05                                    CNT=   55  | STAT | 
+SEQ #006   L=1  R=3 T=[s]      04                                    CNT=   52  | STAT | 
+SEQ #007   L=1  R=2 T=[s]      03                                    CNT=   44  | STAT | 
+SEQ #008   L=1  R=1 T=[s]      01                                    CNT=   44  | STAT | 
+SEQ #009   L=1  R=3 T=[s]      06                                    CNT=   43  | STAT | 
+SEQ #010   L=1  R=1 T=[s]      00                                    CNT=   24  | STAT | 
+SEQ #011   L=1  R=3 T=[s]      07                                    CNT=   13  | STAT | 
+SEQ #012   L=1  R=4 T=[s]      08                                    CNT=    2  | STAT | 
+
+
+Local block keys list ( 14 keys )
+
+SEQ #000   L=2  R=3 T=[m]      04 04                                 CNT=   27  | STAT | 
+SEQ #001   L=2  R=3 T=[*]      03 04                                 CNT=   22  | STAT | 
+SEQ #002   L=2  R=3 T=[m]      05 05                                 CNT=   20  | STAT | 
+SEQ #003   L=2  R=2 T=[*]      02 03                                 CNT=   16  | STAT | 
+SEQ #004   L=2  R=3 T=[*]      05 04                                 CNT=   15  | STAT | 
+SEQ #005   L=1  R=3 T=[s]      06                                    CNT=   65  | STAT | 
+SEQ #006   L=1  R=2 T=[s]      02                                    CNT=   52  | STAT | 
+SEQ #007   L=1  R=2 T=[s]      03                                    CNT=   47  | STAT | 
+SEQ #008   L=1  R=3 T=[s]      05                                    CNT=   44  | STAT | 
+SEQ #009   L=1  R=1 T=[s]      01                                    CNT=   34  | STAT | 
+SEQ #010   L=1  R=3 T=[s]      04                                    CNT=   32  | STAT | 
+SEQ #011   L=1  R=1 T=[s]      00                                    CNT=   20  | STAT | 
+SEQ #012   L=1  R=3 T=[s]      07                                    CNT=   17  | STAT | 
+SEQ #013   L=1  R=4 T=[s]      08                                    CNT=    1  | STAT | 
+
+
+Local block keys list ( 13 keys )
+
+SEQ #000   L=2  R=3 T=[*]      03 04                                 CNT=   31  | STAT | 
+SEQ #001   L=2  R=3 T=[m]      04 04                                 CNT=   20  | STAT | 
+SEQ #002   L=2  R=3 T=[m]      05 05                                 CNT=   19  | STAT | 
+SEQ #003   L=1  R=2 T=[s]      03                                    CNT=   63  | STAT | 
+SEQ #004   L=1  R=2 T=[s]      02                                    CNT=   61  | STAT | 
+SEQ #005   L=1  R=3 T=[s]      05                                    CNT=   59  | STAT | 
+SEQ #006   L=1  R=3 T=[s]      04                                    CNT=   56  | STAT | 
+SEQ #007   L=1  R=3 T=[s]      06                                    CNT=   56  | STAT | 
+SEQ #008   L=1  R=1 T=[s]      01                                    CNT=   35  | STAT | 
+SEQ #009   L=1  R=1 T=[s]      00                                    CNT=   20  | STAT | 
+SEQ #010   L=1  R=3 T=[s]      07                                    CNT=   17  | STAT | 
+SEQ #011   L=1  R=4 T=[s]      08                                    CNT=    3  | STAT | 
+SEQ #012   L=1  R=4 T=[s]      09                                    CNT=    2  | STAT | 
+
+
+Local block keys list ( 14 keys )
+
+SEQ #000   L=2  R=3 T=[*]      03 04                                 CNT=   32  | STAT | 
+SEQ #001   L=2  R=3 T=[*]      03 05                                 CNT=   22  | STAT | 
+SEQ #002   L=2  R=2 T=[*]      03 02                                 CNT=   15  | STAT | 
+SEQ #003   L=2  R=3 T=[*]      02 04                                 CNT=   14  | STAT | 
+SEQ #004   L=1  R=3 T=[s]      04                                    CNT=   60  | STAT | 
+SEQ #005   L=1  R=3 T=[s]      05                                    CNT=   59  | STAT | 
+SEQ #006   L=1  R=3 T=[s]      06                                    CNT=   52  | STAT | 
+SEQ #007   L=1  R=2 T=[s]      03                                    CNT=   40  | STAT | 
+SEQ #008   L=1  R=1 T=[s]      01                                    CNT=   40  | STAT | 
+SEQ #009   L=1  R=2 T=[s]      02                                    CNT=   39  | STAT | 
+SEQ #010   L=1  R=1 T=[s]      00                                    CNT=   29  | STAT | 
+SEQ #011   L=1  R=3 T=[s]      07                                    CNT=   22  | STAT | 
+SEQ #012   L=1  R=4 T=[s]      08                                    CNT=    4  | STAT | 
+SEQ #013   L=1  R=4 T=[s]      09                                    CNT=    1  | STAT | 
+
+
+Local block keys list ( 13 keys )
+
+SEQ #000   L=3  R=3 T=[*]      04 05 05                              CNT=   14  | STAT | 
+SEQ #001   L=2  R=3 T=[*]      03 04                                 CNT=   23  | STAT | 
+SEQ #002   L=2  R=2 T=[m]      03 03                                 CNT=   16  | STAT | 
+SEQ #003   L=2  R=3 T=[m]      04 04                                 CNT=   15  | STAT | 
+SEQ #004   L=1  R=3 T=[s]      05                                    CNT=   79  | STAT | 
+SEQ #005   L=1  R=2 T=[s]      02                                    CNT=   68  | STAT | 
+SEQ #006   L=1  R=3 T=[s]      06                                    CNT=   49  | STAT | 
+SEQ #007   L=1  R=2 T=[s]      03                                    CNT=   43  | STAT | 
+SEQ #008   L=1  R=3 T=[s]      04                                    CNT=   39  | STAT | 
+SEQ #009   L=1  R=1 T=[s]      01                                    CNT=   34  | STAT | 
+SEQ #010   L=1  R=1 T=[s]      00                                    CNT=   27  | STAT | 
+SEQ #011   L=1  R=3 T=[s]      07                                    CNT=   18  | STAT | 
+SEQ #012   L=1  R=4 T=[s]      08                                    CNT=    5  | STAT | 
+
+
+Local block keys list ( 15 keys )
+
+SEQ #000   L=2  R=3 T=[*]      04 03                                 CNT=   27  | STAT | 
+SEQ #001   L=2  R=3 T=[*]      05 04                                 CNT=   21  | STAT | 
+SEQ #002   L=2  R=2 T=[*]      02 03                                 CNT=   18  | STAT | 
+SEQ #003   L=2  R=2 T=[*]      01 03                                 CNT=   14  | STAT | 
+SEQ #004   L=2  R=3 T=[*]      02 04                                 CNT=   15  | STAT | 
+SEQ #005   L=1  R=3 T=[s]      04                                    CNT=   57  | STAT | 
+SEQ #006   L=1  R=3 T=[s]      05                                    CNT=   57  | STAT | 
+SEQ #007   L=1  R=2 T=[s]      03                                    CNT=   44  | STAT | 
+SEQ #008   L=1  R=3 T=[s]      06                                    CNT=   40  | STAT | 
+SEQ #009   L=1  R=1 T=[s]      01                                    CNT=   34  | STAT | 
+SEQ #010   L=1  R=2 T=[s]      02                                    CNT=   32  | STAT | 
+SEQ #011   L=1  R=1 T=[s]      00                                    CNT=   23  | STAT | 
+SEQ #012   L=1  R=3 T=[s]      07                                    CNT=   21  | STAT | 
+SEQ #013   L=1  R=4 T=[s]      08                                    CNT=   12  | STAT | 
+SEQ #014   L=1  R=4 T=[s]      09                                    CNT=    2  | STAT | 
+
+
+Local block keys list ( 14 keys )
+
+SEQ #000   L=2  R=3 T=[*]      04 03                                 CNT=   37  | STAT | 
+SEQ #001   L=2  R=2 T=[m]      03 03                                 CNT=   23  | STAT | 
+SEQ #002   L=2  R=3 T=[m]      04 04                                 CNT=   18  | STAT | 
+SEQ #003   L=2  R=2 T=[*]      03 02                                 CNT=   16  | STAT | 
+SEQ #004   L=2  R=2 T=[*]      02 01                                 CNT=   13  | STAT | 
+SEQ #005   L=1  R=3 T=[s]      05                                    CNT=   62  | STAT | 
+SEQ #006   L=1  R=1 T=[s]      01                                    CNT=   49  | STAT | 
+SEQ #007   L=1  R=3 T=[s]      04                                    CNT=   48  | STAT | 
+SEQ #008   L=1  R=2 T=[s]      02                                    CNT=   47  | STAT | 
+SEQ #009   L=1  R=2 T=[s]      03                                    CNT=   33  | STAT | 
+SEQ #010   L=1  R=1 T=[s]      00                                    CNT=   28  | STAT | 
+SEQ #011   L=1  R=3 T=[s]      06                                    CNT=   25  | STAT | 
+SEQ #012   L=1  R=3 T=[s]      07                                    CNT=    5  | STAT | 
+SEQ #013   L=1  R=4 T=[s]      08                                    CNT=    1  | STAT | 
+
+
+Local block keys list ( 14 keys )
+
+SEQ #000   L=2  R=3 T=[*]      03 04                                 CNT=   31  | STAT | 
+SEQ #001   L=2  R=3 T=[m]      05 05                                 CNT=   24  | STAT | 
+SEQ #002   L=2  R=2 T=[*]      03 02                                 CNT=   20  | STAT | 
+SEQ #003   L=2  R=3 T=[m]      04 04                                 CNT=   18  | STAT | 
+SEQ #004   L=1  R=3 T=[s]      04                                    CNT=   59  | STAT | 
+SEQ #005   L=1  R=3 T=[s]      05                                    CNT=   53  | STAT | 
+SEQ #006   L=1  R=3 T=[s]      06                                    CNT=   50  | STAT | 
+SEQ #007   L=1  R=2 T=[s]      02                                    CNT=   46  | STAT | 
+SEQ #008   L=1  R=2 T=[s]      03                                    CNT=   41  | STAT | 
+SEQ #009   L=1  R=1 T=[s]      01                                    CNT=   30  | STAT | 
+SEQ #010   L=1  R=1 T=[s]      00                                    CNT=   26  | STAT | 
+SEQ #011   L=1  R=3 T=[s]      07                                    CNT=   15  | STAT | 
+SEQ #012   L=1  R=4 T=[s]      08                                    CNT=    5  | STAT | 
+SEQ #013   L=1  R=4 T=[s]      09                                    CNT=    1  | STAT | 
+
+
+ >>> Global DB Keys List <<< Total : 24 keys
+
+SEQ #000   L=2  R=3 T=[m]      04 04                                 CNT=  127  | STAT | 
+SEQ #001   L=2  R=3 T=[*]      04 03                                 CNT=   87  | STAT | 
+SEQ #002   L=2  R=2 T=[*]      02 03                                 CNT=   52  | STAT | 
+SEQ #003   L=2  R=3 T=[*]      05 03                                 CNT=   18  | STAT | 
+SEQ #004   L=1  R=2 T=[s]      02                                    CNT=  404  | STAT | 
+SEQ #005   L=1  R=3 T=[s]      05                                    CNT=  468  | STAT | 
+SEQ #006   L=1  R=3 T=[s]      04                                    CNT=  403  | STAT | 
+SEQ #007   L=1  R=2 T=[s]      03                                    CNT=  355  | STAT | 
+SEQ #008   L=1  R=1 T=[s]      01                                    CNT=  300  | STAT | 
+SEQ #009   L=1  R=3 T=[s]      06                                    CNT=  380  | STAT | 
+SEQ #010   L=1  R=1 T=[s]      00                                    CNT=  197  | STAT | 
+SEQ #011   L=1  R=3 T=[s]      07                                    CNT=  128  | STAT | 
+SEQ #012   L=1  R=4 T=[s]      08                                    CNT=   33  | STAT | 
+SEQ #013   L=2  R=3 T=[*]      03 04                                 CNT=  139  | STAT | 
+SEQ #014   L=2  R=3 T=[m]      05 05                                 CNT=   63  | STAT | 
+SEQ #015   L=2  R=3 T=[*]      05 04                                 CNT=   36  | STAT | 
+SEQ #016   L=1  R=4 T=[s]      09                                    CNT=    6  | STAT | 
+SEQ #017   L=2  R=3 T=[*]      03 05                                 CNT=   22  | STAT | 
+SEQ #018   L=2  R=2 T=[*]      03 02                                 CNT=   51  | STAT | 
+SEQ #019   L=2  R=3 T=[*]      02 04                                 CNT=   29  | STAT | 
+SEQ #020   L=3  R=3 T=[*]      04 05 05                              CNT=   14  | STAT | 
+SEQ #021   L=2  R=2 T=[m]      03 03                                 CNT=   39  | STAT | 
+SEQ #022   L=2  R=2 T=[*]      01 03                                 CNT=   14  | STAT | 
+SEQ #023   L=2  R=2 T=[*]      02 01                                 CNT=   13  | STAT | 
+
+Write global keys
+--------------------------------------------------------------------------------------------------------------------------------
+Processing Part # 0 Block # 0   @     0:512
+Local Keys Indexes : 6,9,1,3,7,5,8,10,4,2,11,0,12
+Spcs Values  : 52.43.46.36.44.55.44.24.59.36.13.58.2
+SYM # 0 S=   52
+SYM # 1 S=   43
+SYM # 2 S=   46
+SYM # 3 S=   36
+SYM # 4 S=   44
+SYM # 5 S=   55
+SYM # 6 S=   44
+SYM # 7 S=   24
+SYM # 8 S=   59
+SYM # 9 S=   36
+SYM #10 S=   13
+SYM #11 S=   58
+SYM #12 S=    2
+Link #12 & #10  vals[ 13]= 15
+Link #13 & # 7  vals[ 14]= 39
+Link # 3 & # 9  vals[ 15]= 72
+Link #14 & # 1  vals[ 16]= 82
+Link # 4 & # 6  vals[ 17]= 88
+Link # 2 & # 0  vals[ 18]= 98
+Link # 5 & #11  vals[ 19]=113
+Link # 8 & #15  vals[ 20]=131
+Link #16 & #17  vals[ 21]=170
+Link #18 & #19  vals[ 22]=211
+Link #20 & #21  vals[ 23]=301
+Link #22 & #23  vals[ 24]=512
+0BF0E350 : 0B330032031100
+bstrm_local_idxs() cnt=13
+# 0   6
+# 1   9
+# 2   1
+# 3   3
+# 4   7
+# 5   5
+# 6   8
+# 7  10
+# 8   4
+# 9   2
+#10  11
+#11   0
+#12  12
+Bitpath : 
+ # 0:3 001
+ # 1:4 1101
+ # 2:3 000
+ # 3:4 1010
+ # 4:4 1110
+ # 5:3 010
+ # 6:4 1111
+ # 7:5 11001
+ # 8:3 100
+ # 9:4 1011
+ #10:6 110001
+ #11:3 011
+ #12:6 110000
+
+--------------------------------------------------------------------------------------------------------------------------------
+Processing Part # 0 Block # 1   @   512:512
+Local Keys Indexes : 7,4,9,10,13,8,2,15,6,5,0,14,11,12
+Spcs Values  : 47.52.65.20.44.34.32.30.32.44.54.40.17.1
+SYM # 0 S=   47
+SYM # 1 S=   52
+SYM # 2 S=   65
+SYM # 3 S=   20
+SYM # 4 S=   44
+SYM # 5 S=   34
+SYM # 6 S=   32
+SYM # 7 S=   30
+SYM # 8 S=   32
+SYM # 9 S=   44
+SYM #10 S=   54
+SYM #11 S=   40
+SYM #12 S=   17
+SYM #13 S=    1
+Link #13 & #12  vals[ 14]= 18
+Link #14 & # 3  vals[ 15]= 38
+Link # 7 & # 6  vals[ 16]= 62
+Link # 8 & # 5  vals[ 17]= 66
+Link #15 & #11  vals[ 18]= 78
+Link # 4 & # 9  vals[ 19]= 88
+Link # 0 & # 1  vals[ 20]= 99
+Link #10 & #16  vals[ 21]=116
+Link # 2 & #17  vals[ 22]=131
+Link #18 & #19  vals[ 23]=166
+Link #20 & #21  vals[ 24]=215
+Link #22 & #23  vals[ 25]=297
+Link #24 & #25  vals[ 26]=512
+0CF238D400 : 0C33020320311000
+bstrm_local_idxs() cnt=14
+# 0   7
+# 1   4
+# 2   9
+# 3  10
+# 4  13
+# 5   8
+# 6   2
+# 7  15
+# 8   6
+# 9   5
+#10   0
+#11  14
+#12  11
+#13  12
+Bitpath : 
+ # 0:3 000
+ # 1:3 001
+ # 2:3 100
+ # 3:5 11001
+ # 4:4 1110
+ # 5:4 1011
+ # 6:4 0111
+ # 7:4 0110
+ # 8:4 1010
+ # 9:4 1111
+ #10:3 010
+ #11:4 1101
+ #12:6 110001
+ #13:6 110000
+
+--------------------------------------------------------------------------------------------------------------------------------
+Processing Part # 0 Block # 2   @  1024:512
+Local Keys Indexes : 4,7,8,10,5,13,6,0,9,16,12,11,14
+Spcs Values  : 61.63.35.20.59.62.56.40.56.2.3.17.38
+SYM # 0 S=   61
+SYM # 1 S=   63
+SYM # 2 S=   35
+SYM # 3 S=   20
+SYM # 4 S=   59
+SYM # 5 S=   62
+SYM # 6 S=   56
+SYM # 7 S=   40
+SYM # 8 S=   56
+SYM # 9 S=    2
+SYM #10 S=    3
+SYM #11 S=   17
+SYM #12 S=   38
+Link # 9 & #10  vals[ 13]=  5
+Link #13 & #11  vals[ 14]= 22
+Link # 3 & #14  vals[ 15]= 42
+Link # 2 & #12  vals[ 16]= 73
+Link # 7 & #15  vals[ 17]= 82
+Link # 6 & # 8  vals[ 18]=112
+Link # 4 & # 0  vals[ 19]=120
+Link # 5 & # 1  vals[ 20]=125
+Link #16 & #17  vals[ 21]=155
+Link #18 & #19  vals[ 22]=232
+Link #20 & #21  vals[ 23]=280
+Link #22 & #23  vals[ 24]=512
+0BF0CCA4 : 0B330030302210
+bstrm_local_idxs() cnt=13
+# 0   4
+# 1   7
+# 2   8
+# 3  10
+# 4   5
+# 5  13
+# 6   6
+# 7   0
+# 8   9
+# 9  16
+#10  12
+#11  11
+#12  14
+Bitpath : 
+ # 0:3 011
+ # 1:3 101
+ # 2:4 1100
+ # 3:5 11110
+ # 4:3 010
+ # 5:3 100
+ # 6:3 000
+ # 7:4 1110
+ # 8:3 001
+ # 9:7 1111100
+ #10:7 1111101
+ #11:6 111111
+ #12:4 1101
+
+--------------------------------------------------------------------------------------------------------------------------------
+Processing Part # 0 Block # 3   @  1536:512
+Local Keys Indexes : 17,5,7,6,9,8,4,10,13,18,11,19,12,16
+Spcs Values  : 44.59.40.60.52.40.39.29.64.30.22.28.4.1
+SYM # 0 S=   44
+SYM # 1 S=   59
+SYM # 2 S=   40
+SYM # 3 S=   60
+SYM # 4 S=   52
+SYM # 5 S=   40
+SYM # 6 S=   39
+SYM # 7 S=   29
+SYM # 8 S=   64
+SYM # 9 S=   30
+SYM #10 S=   22
+SYM #11 S=   28
+SYM #12 S=    4
+SYM #13 S=    1
+Link #13 & #12  vals[ 14]=  5
+Link #14 & #10  vals[ 15]= 27
+Link #15 & #11  vals[ 16]= 55
+Link # 7 & # 9  vals[ 17]= 59
+Link # 6 & # 2  vals[ 18]= 79
+Link # 5 & # 0  vals[ 19]= 84
+Link # 4 & #16  vals[ 20]=107
+Link # 1 & #17  vals[ 21]=118
+Link # 3 & # 8  vals[ 22]=124
+Link #18 & #19  vals[ 23]=163
+Link #20 & #21  vals[ 24]=225
+Link #22 & #23  vals[ 25]=287
+Link #24 & #25  vals[ 26]=512
+0CF948CC00 : 0C33211020303000
+bstrm_local_idxs() cnt=14
+# 0  17
+# 1   5
+# 2   7
+# 3   6
+# 4   9
+# 5   8
+# 6   4
+# 7  10
+# 8  13
+# 9  18
+#10  11
+#11  19
+#12  12
+#13  16
+Bitpath : 
+ # 0:4 1111
+ # 1:3 010
+ # 2:4 1101
+ # 3:3 100
+ # 4:3 000
+ # 5:4 1110
+ # 6:4 1100
+ # 7:4 0110
+ # 8:3 101
+ # 9:4 0111
+ #10:5 00101
+ #11:4 0011
+ #12:6 001001
+ #13:6 001000
+
+--------------------------------------------------------------------------------------------------------------------------------
+Processing Part # 0 Block # 4   @  2048:512
+Local Keys Indexes : 4,0,8,5,6,9,7,10,13,20,11,21,12
+Spcs Values  : 68.30.34.79.39.49.43.27.46.42.18.32.5
+SYM # 0 S=   68
+SYM # 1 S=   30
+SYM # 2 S=   34
+SYM # 3 S=   79
+SYM # 4 S=   39
+SYM # 5 S=   49
+SYM # 6 S=   43
+SYM # 7 S=   27
+SYM # 8 S=   46
+SYM # 9 S=   42
+SYM #10 S=   18
+SYM #11 S=   32
+SYM #12 S=    5
+Link #12 & #10  vals[ 13]= 23
+Link #13 & # 7  vals[ 14]= 50
+Link # 1 & #11  vals[ 15]= 62
+Link # 2 & # 4  vals[ 16]= 73
+Link # 9 & # 6  vals[ 17]= 85
+Link # 8 & # 5  vals[ 18]= 95
+Link #14 & #15  vals[ 19]=112
+Link # 0 & #16  vals[ 20]=141
+Link # 3 & #17  vals[ 21]=164
+Link #18 & #19  vals[ 22]=207
+Link #20 & #21  vals[ 23]=305
+Link #22 & #23  vals[ 24]=512
+0BF34388 : 0B330310032020
+bstrm_local_idxs() cnt=13
+# 0   4
+# 1   0
+# 2   8
+# 3   5
+# 4   6
+# 5   9
+# 6   7
+# 7  10
+# 8  13
+# 9  20
+#10  11
+#11  21
+#12  12
+Bitpath : 
+ # 0:3 100
+ # 1:4 0110
+ # 2:4 1010
+ # 3:3 110
+ # 4:4 1011
+ # 5:3 001
+ # 6:4 1111
+ # 7:4 0101
+ # 8:3 000
+ # 9:4 1110
+ #10:5 01001
+ #11:4 0111
+ #12:5 01000
+
+--------------------------------------------------------------------------------------------------------------------------------
+Processing Part # 0 Block # 5   @  2560:512
+Local Keys Indexes : 7,8,9,6,19,1,15,10,5,4,2,11,12,22,16
+Spcs Values  : 44.34.40.57.30.54.42.23.57.32.36.21.12.28.2
+SYM # 0 S=   44
+SYM # 1 S=   34
+SYM # 2 S=   40
+SYM # 3 S=   57
+SYM # 4 S=   30
+SYM # 5 S=   54
+SYM # 6 S=   42
+SYM # 7 S=   23
+SYM # 8 S=   57
+SYM # 9 S=   32
+SYM #10 S=   36
+SYM #11 S=   21
+SYM #12 S=   12
+SYM #13 S=   28
+SYM #14 S=    2
+Link #14 & #12  vals[ 15]= 14
+Link #15 & #11  vals[ 16]= 35
+Link # 7 & #13  vals[ 17]= 51
+Link # 4 & # 9  vals[ 18]= 62
+Link # 1 & #16  vals[ 19]= 69
+Link #10 & # 2  vals[ 20]= 76
+Link # 6 & # 0  vals[ 21]= 86
+Link #17 & # 5  vals[ 22]=105
+Link # 3 & # 8  vals[ 23]=114
+Link #18 & #19  vals[ 24]=131
+Link #20 & #21  vals[ 25]=162
+Link #22 & #23  vals[ 26]=219
+Link #24 & #25  vals[ 27]=293
+Link #26 & #27  vals[ 28]=512
+0DF43C9300 : 0D33100330210300
+bstrm_local_idxs() cnt=15
+# 0   7
+# 1   8
+# 2   9
+# 3   6
+# 4  19
+# 5   1
+# 6  15
+# 7  10
+# 8   5
+# 9   4
+#10   2
+#11  11
+#12  12
+#13  22
+#14  16
+Bitpath : 
+ # 0:4 1111
+ # 1:4 1010
+ # 2:4 1101
+ # 3:3 010
+ # 4:4 1000
+ # 5:3 001
+ # 6:4 1110
+ # 7:4 0000
+ # 8:3 011
+ # 9:4 1001
+ #10:4 1100
+ #11:5 10111
+ #12:6 101101
+ #13:4 0001
+ #14:6 101100
+
+--------------------------------------------------------------------------------------------------------------------------------
+Processing Part # 0 Block # 6   @  3072:512
+Local Keys Indexes : 4,1,9,18,0,5,10,23,8,7,6,21,11,12
+Spcs Values  : 47.74.25.32.36.62.28.26.49.33.48.46.5.1
+SYM # 0 S=   47
+SYM # 1 S=   74
+SYM # 2 S=   25
+SYM # 3 S=   32
+SYM # 4 S=   36
+SYM # 5 S=   62
+SYM # 6 S=   28
+SYM # 7 S=   26
+SYM # 8 S=   49
+SYM # 9 S=   33
+SYM #10 S=   48
+SYM #11 S=   46
+SYM #12 S=    5
+SYM #13 S=    1
+Link #13 & #12  vals[ 14]=  6
+Link #14 & # 2  vals[ 15]= 31
+Link # 7 & # 6  vals[ 16]= 54
+Link #15 & # 3  vals[ 17]= 63
+Link # 9 & # 4  vals[ 18]= 69
+Link #11 & # 0  vals[ 19]= 93
+Link #10 & # 8  vals[ 20]= 97
+Link #16 & # 5  vals[ 21]=116
+Link #17 & #18  vals[ 22]=132
+Link # 1 & #19  vals[ 23]=167
+Link #20 & #21  vals[ 24]=213
+Link #22 & #23  vals[ 25]=299
+Link #24 & #25  vals[ 26]=512
+0CF13D4200 : 0C33010331100200
+bstrm_local_idxs() cnt=14
+# 0   4
+# 1   1
+# 2   9
+# 3  18
+# 4   0
+# 5   5
+# 6  10
+# 7  23
+# 8   8
+# 9   7
+#10   6
+#11  21
+#12  11
+#13  12
+Bitpath : 
+ # 0:4 1111
+ # 1:3 110
+ # 2:5 10001
+ # 3:4 1001
+ # 4:4 1011
+ # 5:3 011
+ # 6:4 0101
+ # 7:4 0100
+ # 8:3 001
+ # 9:4 1010
+ #10:3 000
+ #11:4 1110
+ #12:6 100001
+ #13:6 100000
+
+--------------------------------------------------------------------------------------------------------------------------------
+Processing Part # 0 Block # 7   @  3584:512
+Local Keys Indexes : 6,14,4,8,0,5,10,7,9,13,18,12,11,16
+Spcs Values  : 59.48.46.30.36.53.26.41.50.62.40.5.15.1
+SYM # 0 S=   59
+SYM # 1 S=   48
+SYM # 2 S=   46
+SYM # 3 S=   30
+SYM # 4 S=   36
+SYM # 5 S=   53
+SYM # 6 S=   26
+SYM # 7 S=   41
+SYM # 8 S=   50
+SYM # 9 S=   62
+SYM #10 S=   40
+SYM #11 S=    5
+SYM #12 S=   15
+SYM #13 S=    1
+Link #13 & #11  vals[ 14]=  6
+Link #14 & #12  vals[ 15]= 21
+Link #15 & # 6  vals[ 16]= 47
+Link # 3 & # 4  vals[ 17]= 66
+Link #10 & # 7  vals[ 18]= 81
+Link # 2 & #16  vals[ 19]= 93
+Link # 1 & # 8  vals[ 20]= 98
+Link # 5 & # 0  vals[ 21]=112
+Link # 9 & #17  vals[ 22]=128
+Link #18 & #19  vals[ 23]=174
+Link #20 & #21  vals[ 24]=210
+Link #22 & #23  vals[ 25]=302
+Link #24 & #25  vals[ 26]=512
+0CF0E32500 : 0C33003203021100
+bstrm_local_idxs() cnt=14
+# 0   6
+# 1  14
+# 2   4
+# 3   8
+# 4   0
+# 5   5
+# 6  10
+# 7   7
+# 8   9
+# 9  13
+#10  18
+#11  12
+#12  11
+#13  16
+Bitpath : 
+ # 0:3 011
+ # 1:3 000
+ # 2:4 1110
+ # 3:4 1010
+ # 4:4 1011
+ # 5:3 010
+ # 6:5 11111
+ # 7:4 1101
+ # 8:3 001
+ # 9:3 100
+ #10:4 1100
+ #11:7 1111001
+ #12:6 111101
+ #13:7 1111000
+
+Write Header
+Header size 16 bytes

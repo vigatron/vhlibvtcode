@@ -1,0 +1,13 @@
+# Артефакты сборки и прогонов (см. scripts/tb_lib.sh)
+build/
+logs/
+*.vvp
+*.vcd
+*.fst
+*.vcd.*
+
+# Python
+__pycache__/
+*.pyc
+
+tmp

@@ -1,0 +1,53 @@
+[*]
+[*] vhlibvtcode - autoenum: qwen3.5-2b-vec-2048 (4 TCode)
+[*]
+[dumpfile] "../build/autoenum_qwen2b_2048_tb.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+[sst_expanded] 1
+[sst_vpaned_height] 320
+@28
+autoenum_qwen2b_2048_tb.clk
+autoenum_qwen2b_2048_tb.rst
+[color] 3
+autoenum_qwen2b_2048_tb.tlen[7:0]
+[color] 3
+autoenum_qwen2b_2048_tb.tavail
+[color] 3
+autoenum_qwen2b_2048_tb.code[1:0]
+[color] 2
+autoenum_qwen2b_2048_tb.rd
+[color] 5
+autoenum_qwen2b_2048_tb.wr_en
+@23
+[color] 5
+autoenum_qwen2b_2048_tb.wr_addr[8:0]
+[color] 5
+autoenum_qwen2b_2048_tb.wr_data[31:0]
+@28
+[color] 7
+autoenum_qwen2b_2048_tb.done
+autoenum_qwen2b_2048_tb.sp_we
+autoenum_qwen2b_2048_tb.sp_addr[8:0]
+autoenum_qwen2b_2048_tb.sp_wdata[31:0]
+autoenum_qwen2b_2048_tb.sp_rdata[31:0]
+autoenum_qwen2b_2048_tb.busy
+autoenum_qwen2b_2048_tb.error
+autoenum_qwen2b_2048_tb.dbg_state[3:0]
+autoenum_qwen2b_2048_tb.dbg_n[7:0]
+autoenum_qwen2b_2048_tb.dbg_rootidx[6:0]
+autoenum_qwen2b_2048_tb.dbg_sizesyms[6:0]
+autoenum_qwen2b_2048_tb.dbg_alloc[6:0]
+autoenum_qwen2b_2048_tb.dbg_leafc[6:0]
+autoenum_qwen2b_2048_tb.dbg_cur[6:0]
+autoenum_qwen2b_2048_tb.dbg_layer[5:0]
+autoenum_qwen2b_2048_tb.dbg_up[6:0]
+autoenum_qwen2b_2048_tb.dbg_lch[6:0]
+autoenum_qwen2b_2048_tb.dbg_rch[6:0]
+autoenum_qwen2b_2048_tb.dbg_sp[9:0]
+autoenum_qwen2b_2048_tb.dbg_req_cnt[7:0]
+autoenum_qwen2b_2048_tb.dbg_use_cnt[7:0]
+autoenum_qwen2b_2048_tb.dbg_code_rdy
+[pattern_trace] 1
+[pattern_trace] 0

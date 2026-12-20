@@ -1,0 +1,3 @@
+# Источники DUT tcode (Verilog-2005).
+# Используется тестбенчами run_test_*.sh в scripts/tcode/.
+src/tcode.v

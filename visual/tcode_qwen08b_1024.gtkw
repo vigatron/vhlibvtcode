@@ -1,0 +1,47 @@
+[*]
+[*] vhlibvtcode - tcode: qwen3.5-0.8b-vec-1024 (2 TCode)
+[*]
+[dumpfile] "../build/tcode_qwen08b_1024_tb.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+[sst_expanded] 1
+[sst_vpaned_height] 320
+@28
+tcode_qwen08b_1024_tb.clk
+tcode_qwen08b_1024_tb.rst
+[color] 7
+tcode_qwen08b_1024_tb.rx_start
+[color] 3
+tcode_qwen08b_1024_tb.rx_en
+@22
+[color] 3
+tcode_qwen08b_1024_tb.rx_data[7:0]
+@28
+[color] 2
+tcode_qwen08b_1024_tb.tavail
+@29
+[color] 5
+tcode_qwen08b_1024_tb.rd
+@28
+[color] 5
+tcode_qwen08b_1024_tb.obus[1:0]
+tcode_qwen08b_1024_tb.dbg_slot_wr
+tcode_qwen08b_1024_tb.dbg_slot_rd
+tcode_qwen08b_1024_tb.dbg_wr_active
+tcode_qwen08b_1024_tb.dbg_wr_ptr[4:0]
+tcode_qwen08b_1024_tb.dbg_act0
+tcode_qwen08b_1024_tb.dbg_act1
+tcode_qwen08b_1024_tb.dbg_n0[7:0]
+tcode_qwen08b_1024_tb.dbg_n1[7:0]
+tcode_qwen08b_1024_tb.dbg_nb0[4:0]
+tcode_qwen08b_1024_tb.dbg_nb1[4:0]
+tcode_qwen08b_1024_tb.tlen[7:0]
+tcode_qwen08b_1024_tb.dbg_rd_ptr[6:0]
+tcode_qwen08b_1024_tb.dbg_cur_byte[7:0]
+tcode_qwen08b_1024_tb.busy
+tcode_qwen08b_1024_tb.error
+tcode_qwen08b_1024_tb.dbg_buf0[7:0]
+tcode_qwen08b_1024_tb.dbg_buf1[7:0]
+tcode_qwen08b_1024_tb.dbg_buf16[7:0]
+tcode_qwen08b_1024_tb.dbg_buf17[7:0]

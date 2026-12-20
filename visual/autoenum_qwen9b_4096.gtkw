@@ -1,0 +1,60 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Sun Dec 20 13:50:39 2026
+[*]
+[dumpfile] "../build/autoenum_qwen9b_4096_tb.vcd"
+[dumpfile_mtime] "Sun Dec 20 13:38:44 2026"
+[dumpfile_size] 89713
+[savefile] "/home/stepper2/VHSourcesVHDL/vhlibvtcode/visual/autoenum_qwen9b_4096.gtkw"
+[timestart] 117500
+[size] 1964 1368
+[pos] 1817 437
+*-14.700000 206800 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 269
+[signals_width] 287
+[sst_expanded] 1
+[sst_vpaned_height] 519
+@28
+autoenum_qwen9b_4096_tb.clk
+autoenum_qwen9b_4096_tb.rst
+[color] 3
+autoenum_qwen9b_4096_tb.tlen[7:0]
+[color] 3
+autoenum_qwen9b_4096_tb.tavail
+[color] 3
+autoenum_qwen9b_4096_tb.code[1:0]
+[color] 2
+autoenum_qwen9b_4096_tb.rd
+[color] 5
+autoenum_qwen9b_4096_tb.wr_en
+@23
+[color] 5
+autoenum_qwen9b_4096_tb.wr_addr[8:0]
+[color] 5
+autoenum_qwen9b_4096_tb.wr_data[31:0]
+@28
+[color] 7
+autoenum_qwen9b_4096_tb.done
+autoenum_qwen9b_4096_tb.sp_we
+autoenum_qwen9b_4096_tb.sp_addr[8:0]
+autoenum_qwen9b_4096_tb.sp_wdata[31:0]
+autoenum_qwen9b_4096_tb.sp_rdata[31:0]
+autoenum_qwen9b_4096_tb.busy
+autoenum_qwen9b_4096_tb.error
+autoenum_qwen9b_4096_tb.dbg_state[3:0]
+autoenum_qwen9b_4096_tb.dbg_n[7:0]
+autoenum_qwen9b_4096_tb.dbg_rootidx[6:0]
+autoenum_qwen9b_4096_tb.dbg_sizesyms[6:0]
+autoenum_qwen9b_4096_tb.dbg_alloc[6:0]
+autoenum_qwen9b_4096_tb.dbg_leafc[6:0]
+autoenum_qwen9b_4096_tb.dbg_cur[6:0]
+autoenum_qwen9b_4096_tb.dbg_layer[5:0]
+autoenum_qwen9b_4096_tb.dbg_up[6:0]
+autoenum_qwen9b_4096_tb.dbg_lch[6:0]
+autoenum_qwen9b_4096_tb.dbg_rch[6:0]
+autoenum_qwen9b_4096_tb.dbg_sp[9:0]
+autoenum_qwen9b_4096_tb.dbg_req_cnt[7:0]
+autoenum_qwen9b_4096_tb.dbg_use_cnt[7:0]
+autoenum_qwen9b_4096_tb.dbg_code_rdy
+[pattern_trace] 1
+[pattern_trace] 0

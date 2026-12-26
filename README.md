@@ -3,16 +3,15 @@
 ![Verilog-2005](https://img.shields.io/badge/DUT_Verilog--2005_(IEEE_1364--2005)-1364FF)
 ![SystemVerilog-2012](https://img.shields.io/badge/TB_SystemVerilog--2012_(IEEE_1800--2012)-CC3300)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
-![Rev](https://img.shields.io/badge/Rev-0.0.1-informational)
-![Stage](https://img.shields.io/badge/stage-1%20of%203-informational)
-![Date](https://img.shields.io/badge/date-2026--12--20-informational)
+![Version](https://img.shields.io/badge/version-v0.0.2-informational)
+![Date](https://img.shields.io/badge/date-2026--12--26-informational)
 
-Verilog-2005 DUT that accepts a TCode byte stream, reconstructs a Huffman
-tree and stores it in a dual-port RAM table.
-**Rev 0.0.1 — stage 1 of 3, work in progress.** See [Status](#status).
+Verilog-2005 component library (v 0.0.2) that accepts a TCode byte stream,
+reconstructs a Huffman tree and stores it in a dual-port RAM table.
+See [Status](#status).
 
 Author: Viktor Glebov / vigatron / V01G04A81, 2026
-Rev: 0.0.1 (stage 1 of 3)
+Version: v 0.0.2
 
 ## Overview (target pipeline)
 
@@ -42,11 +41,12 @@ Real TCode tree reconstruction: 47–60 clock cycles (~0.35–0.45 µs at 133 MH
 > TCode/Huffman pipeline in near real time: tree reconstruction alone takes
 > 47–60 clock cycles (~0.35–0.45 µs at 133 MHz) for the real N = 12..15
 > frames. Full BF16 output reconstruction (bitstream decode, keys, stream
-> assembly) is a later stage; this revision implements the tree/table stage.
+> assembly) is outside the scope of this version, which implements
+> tree/table reconstruction.
 
 
 
-## Architecture (target, integration in progress)
+## Architecture
 
 The top-level DUT receives a TCode byte stream through `tcode`, which buffers
 the frame and emits 2-bit node types. `autoenum` consumes these types and builds
@@ -161,12 +161,10 @@ All PUSHK results are from the 0.1.0 demonstration pipeline, not the planned
 
 ## Status
 
-- Revision 0.0.1 — stage 1 of 3 (current scope: `tcode -> autoenum -> hufftbl -> DPORT_RAM_2K`)
-- Implemented and tested: `tcode`, `autoenum`, `SPORT_RAM_2K`,
-  `DPORT_RAM_2K`
-- In progress: `hufftbl` and top-level `TOP` integration
-- Out of scope for now: bitstream decoding, keys, output stream assembly
-- Next stages: (2) `hufftbl` + `TOP` integration, (3) bitstream decode, keys, output assembly
+- Version: v 0.0.2 — Verilog-2005 component library.
+- Scope: `tcode -> autoenum -> hufftbl -> DPORT_RAM_2K`
+- Implemented and tested: `tcode`, `autoenum`, `SPORT_RAM_2K`, `DPORT_RAM_2K`
+- Not included: bitstream decoding, keys, output stream assembly
 
 ## License
 
